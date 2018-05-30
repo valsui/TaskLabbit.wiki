@@ -8,11 +8,13 @@
 NavBar
 * Components:
     * SessionButtonsContainer + SessionButtons
+            
         * State: session
 --- --- --- 
 [![Session.png](https://s15.postimg.cc/lhwlr1hwr/Session.png)](https://postimg.cc/image/hyao18f6v/)
 [![Main_Page.png](https://s15.postimg.cc/7bc9iizsr/Main_Page.png)](https://postimg.cc/image/9so0psjp3/)
 ### Describe Task
+* 
 [![Describe_Task.png](https://s15.postimg.cc/55mk1ebbv/Describe_Task.png)](https://postimg.cc/image/n8fmsm76f/)
 ### Booking and Pricing
 [![Select_Price.png](https://s15.postimg.cc/8p8hrfbjf/Select_Price.png)](https://postimg.cc/image/xii1s2ujr/)
