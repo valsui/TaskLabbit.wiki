@@ -7,8 +7,20 @@
 ### NavBar
 `NavBar`
 * Components:
-    * `SessionButtonsContainer` + `SessionButtons`           
+    * `SessionButtonsContainer` + `SessionButtons` (login/logout buttons)          
         * `State: session`
+
+### Login 
+`Login`
+* `LoginContainer` + `LoginForm`
+
+### Sign Up
+`Sign Up`
+* `SignUpContainer` + `SignUpForm`
+
+### Main
+
+
 --- --- --- 
 [![Session.png](https://s15.postimg.cc/lhwlr1hwr/Session.png)](https://postimg.cc/image/hyao18f6v/)
 [![Main_Page.png](https://s15.postimg.cc/7bc9iizsr/Main_Page.png)](https://postimg.cc/image/9so0psjp3/)
