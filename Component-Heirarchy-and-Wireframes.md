@@ -19,7 +19,20 @@
 * `SignUpContainer` + `SignUpForm`
 
 ### Main
-
+* `Main Page`
+    * `Main Header Splash`
+        * `Main Header Tasks`
+            * `TaskButton` -component
+        * `TaskSearchContainer` + `TaskSearchComponent`
+    * `Main Body`
+        * `SpecificTaskButton` -component
+### TaskForm
+* `TaskFormContainer`
+    * Task Interest
+    * Task Interest
+    * Task Interest
+    * Task Interest
+         
 
 --- --- --- 
 [![Session.png](https://s15.postimg.cc/lhwlr1hwr/Session.png)](https://postimg.cc/image/hyao18f6v/)
