@@ -17,7 +17,8 @@ These are the Minimal Viable Product (MVP) Features for the Task Rabbit, 'Task L
 * User will pick time of task
 * User will be matched with taskers that perform the task 
 * User will choose tasker based on hourly price
-### 4) Get assigned a tasker
 * User will confirm a tasker
-* User will be show task appear in login dashboard
+### 4) Get assigned a tasker
+* User will be have task appear in login dashboard
+* All confirmed tasks will appear in dashboard
 
