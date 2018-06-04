@@ -10,6 +10,7 @@
 ### Login 
 `Login`<br/>
 * `LoginContainer` + `LoginForm`
+
 [![Login.png](https://s15.postimg.cc/j6dyqa5e3/Login.png)](https://postimg.cc/image/itmkk3n47/)
 
 ***
@@ -17,6 +18,7 @@
 ### Sign Up
 `Sign Up`
 * `SignUpContainer` + `SignUpForm`<br/>
+
 [![Sign_Up.png](https://s15.postimg.cc/c363akcsb/Sign_Up.png)](https://postimg.cc/image/4affil6t3/)
 ***
 ### NavBar
@@ -31,6 +33,7 @@
         * `TaskSearchContainer` + `TaskSearchComponent`<br/>
     * `Main Body`<br/>
         * `SpecificTaskButton` -component
+
 [![Main.png](https://s15.postimg.cc/e7qgbvjmj/Main.png)](https://postimg.cc/image/yrvaaczdj/)
 ***
 ### Task Details
@@ -61,4 +64,5 @@
 ### Dashboard
 `Dashboard`
 * `TaskIndexContainer` + `TaskIndex`<br/>
+
 [![Dashboard.png](https://s15.postimg.cc/kmph8dy0b/Dashboard.png)](https://postimg.cc/image/z5wm9sr53/)
