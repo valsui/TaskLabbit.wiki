@@ -67,7 +67,13 @@
 
     },
     session:{
-
+        currentUser:{
+            id: 11,
+            first_name: "Timmy",
+            last_name: "Smith",
+            email: "john.smith@gmail.com",
+            user_task_ids: [5, 6, 1, 2], //tasks ordered
+           }
     }
 }
 ```
