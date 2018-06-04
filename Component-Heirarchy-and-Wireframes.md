@@ -1,4 +1,5 @@
 ## Functional Component Hierarchy
+### Root
 * `Root`
     * `App`
         * `NavBar`
@@ -6,7 +7,6 @@
         * `Footer`
 ### NavBar
 `NavBar`
-* Components:
     * `SessionButtonsContainer` + `SessionButtons` (login/logout buttons)          
         * `State: session`
 
@@ -19,20 +19,36 @@
 * `SignUpContainer` + `SignUpForm`
 
 ### Main
-* `Main Page`
+`Main Page`
     * `Main Header Splash`
         * `Main Header Tasks`
             * `TaskButton` -component
         * `TaskSearchContainer` + `TaskSearchComponent`
     * `Main Body`
         * `SpecificTaskButton` -component
-### TaskForm
-* `TaskFormContainer`
-    * Task Interest
-    * Task Interest
-    * Task Interest
-    * Task Interest
+
+### Task Details
+`Task Details Form`
+will have task keyword as prop
+    * `Task Interest Form`
+    * `Task Location Form`
+    * `Task Details Time Form`
+    * `Task Details Form`
          
+### Task Price
+`Task Price Form`
+    * `TaskerIndexContainer` + `TaskerIndexComponent` 
+        * `TaskerItem`
+    * `TaskPriceContainer`
+        * `TaskTime`
+        * `TaskDate`
+        * `TaskerSort`
+
+### Task Confirm
+`Task Confirmation Form`
+   * `ConfirmationForm`
+
+
 
 --- --- --- 
 [![Session.png](https://s15.postimg.cc/lhwlr1hwr/Session.png)](https://postimg.cc/image/hyao18f6v/)
