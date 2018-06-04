@@ -1,64 +1,64 @@
 ## Functional Component Hierarchy
 ### Root
 * `Root`
-    * `App`
+    * `App` <br/>
         * `NavBar`
         * `MainPage`
         * `Footer`
-### NavBar
-`NavBar`
-    * `SessionButtonsContainer` + `SessionButtons` (login/logout buttons)          
-        * `State: session`
 
+***
 ### Login 
-`Login`
+`Login`<br/>
 * `LoginContainer` + `LoginForm`
+[![Login.png](https://s15.postimg.cc/j6dyqa5e3/Login.png)](https://postimg.cc/image/itmkk3n47/)
+
+***
 
 ### Sign Up
 `Sign Up`
-* `SignUpContainer` + `SignUpForm`
-
+* `SignUpContainer` + `SignUpForm`<br/>
+[![Sign_Up.png](https://s15.postimg.cc/c363akcsb/Sign_Up.png)](https://postimg.cc/image/4affil6t3/)
+***
+### NavBar
+`NavBar`<br/>
+    * `SessionButtonsContainer` + `SessionButtons` (login/logout buttons)   
+        * `State: session`<br/>
 ### Main
-`Main Page`
-    * `Main Header Splash`
-        * `Main Header Tasks`
-            * `TaskButton` -component
-        * `TaskSearchContainer` + `TaskSearchComponent`
-    * `Main Body`
+`Main Page`<br/>
+* `Main Header Splash`<br/>
+        * `Main Header Tasks`<br/>
+            * `TaskButton` -component<br/>
+        * `TaskSearchContainer` + `TaskSearchComponent`<br/>
+    * `Main Body`<br/>
         * `SpecificTaskButton` -component
-
+[![Main.png](https://s15.postimg.cc/e7qgbvjmj/Main.png)](https://postimg.cc/image/yrvaaczdj/)
+***
 ### Task Details
-`Task Details Form`
-will have task keyword as prop
-    * `Task Interest Form`
-    * `Task Location Form`
-    * `Task Details Time Form`
-    * `Task Details Form`
-         
-### Task Price
-`Task Price Form`
-    * `TaskerIndexContainer` + `TaskerIndexComponent` 
-        * `TaskerItem`
-    * `TaskPriceContainer`
-        * `TaskTime`
-        * `TaskDate`
-        * `TaskerSort`
+`Task Details Form`<br/>
+    * `Task Interest Form`<br/>
+    * `Task Location Form`<br/>
+    * `Task Details Time Form`<br/>
+    * `Task Details Form`<br/>
 
+[![Details.png](https://s15.postimg.cc/7jtup9sej/Details.png)](https://postimg.cc/image/vnkmdkavb/)***
+### Task Price
+`Task Price Form`<br/>
+    * `TaskerIndexContainer` + `TaskerIndexComponent` <br/>
+        * `TaskerItem`<br/>
+    * `TaskPriceContainer`<br/>
+        * `TaskTime`<br/>
+        * `TaskDate`<br/>
+        * `TaskerSort`<br/>
+
+[![PIck_Tasker.png](https://s15.postimg.cc/vz22q0m2z/PIck_Tasker.png)](https://postimg.cc/image/uwrw7h39j/)
+``
 ### Task Confirm
 `Task Confirmation Form`
-   * `ConfirmationForm`
+   * `ConfirmationForm`<br/>
+[![Confirm.png](https://s15.postimg.cc/wbtgw99ij/Confirm.png)](https://postimg.cc/image/plczmtmcn/)
+***
 
-
-
---- --- --- 
-[![Session.png](https://s15.postimg.cc/lhwlr1hwr/Session.png)](https://postimg.cc/image/hyao18f6v/)
-[![Main_Page.png](https://s15.postimg.cc/7bc9iizsr/Main_Page.png)](https://postimg.cc/image/9so0psjp3/)
-### Describe Task
-* 
-[![Describe_Task.png](https://s15.postimg.cc/55mk1ebbv/Describe_Task.png)](https://postimg.cc/image/n8fmsm76f/)
-### Booking and Pricing
-[![Select_Price.png](https://s15.postimg.cc/8p8hrfbjf/Select_Price.png)](https://postimg.cc/image/xii1s2ujr/)
-### Confirmation
-[![Confirmation.png](https://s15.postimg.cc/43cdj4v63/Confirmation.png)](https://postimg.cc/image/r4syovutj/)
 ### Dashboard
-[![Dashboard.png](https://s15.postimg.cc/55mk1sgl7/Dashboard.png)](https://postimg.cc/image/b6k8yv37b/)
+`Dashboard`
+* `TaskIndexContainer` + `TaskIndex`<br/>
+[![Dashboard.png](https://s15.postimg.cc/kmph8dy0b/Dashboard.png)](https://postimg.cc/image/z5wm9sr53/)
