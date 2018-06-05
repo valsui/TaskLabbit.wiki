@@ -1,13 +1,13 @@
 ## Functional Component Hierarchy
-### Root
-* `Root`
-    * `App` <br/>
+### Root : `/`
+* `Root` 
+    * `App` 
         * `NavBar`
         * `MainPage`
         * `Footer`
 
 ***
-### Login 
+### Login : `/login`
 `Login`<br/>
 * `LoginContainer` + `LoginForm`
 
@@ -15,17 +15,17 @@
 
 ***
 
-### Sign Up
+### Sign Up : `/signup`
 `Sign Up`
-* `SignUpContainer` + `SignUpForm`<br/>
+* `SignUpContainer` + `SignUpForm`
 
 [![Sign_Up.png](https://s15.postimg.cc/c363akcsb/Sign_Up.png)](https://postimg.cc/image/4affil6t3/)
 ***
-### NavBar
+### NavBar : `/`
 `NavBar`<br/>
     * `SessionButtonsContainer` + `SessionButtons` (login/logout buttons)   
         * `State: session`<br/>
-### Main
+### Main : `/`
 `Main Page`<br/>
 * `Main Header Splash`<br/>
         * `Main Header Tasks`<br/>
@@ -36,33 +36,26 @@
 
 [![Main.png](https://s15.postimg.cc/e7qgbvjmj/Main.png)](https://postimg.cc/image/yrvaaczdj/)
 ***
-### Task Details
-`Task Details Form`<br/>
-    * `Task Interest Form`<br/>
-    * `Task Location Form`<br/>
-    * `Task Details Time Form`<br/>
-    * `Task Details Form`<br/>
+### Task Details : `/task/new`
+`Task Details Form`
 
 [![Details.png](https://s15.postimg.cc/7jtup9sej/Details.png)](https://postimg.cc/image/vnkmdkavb/)***
-### Task Price
+### Task Price : `/task/price`
 `Task Price Form`<br/>
     * `TaskerIndexContainer` + `TaskerIndexComponent` <br/>
         * `TaskerItem`<br/>
-    * `TaskPriceContainer`<br/>
-        * `TaskTime`<br/>
-        * `TaskDate`<br/>
-        * `TaskerSort`<br/>
+    * `TaskDateForm`<br/>
 
 [![PIck_Tasker.png](https://s15.postimg.cc/vz22q0m2z/PIck_Tasker.png)](https://postimg.cc/image/uwrw7h39j/)
 ``
-### Task Confirm
+### Task Confirm : `/task/confirm`
 `Task Confirmation Form`
    * `ConfirmationForm`<br/>
 [![Confirm.png](https://s15.postimg.cc/wbtgw99ij/Confirm.png)](https://postimg.cc/image/plczmtmcn/)
 ***
 
 ### Dashboard
-`Dashboard`
-* `TaskIndexContainer` + `TaskIndex`<br/>
+`Dashboard` : `/:userId/dashboard`
+* `TaskIndexContainer` + `TaskIndex`
 * `TaskSearch`
 [![Dashboard.png](https://s15.postimg.cc/kmph8dy0b/Dashboard.png)](https://postimg.cc/image/z5wm9sr53/)
