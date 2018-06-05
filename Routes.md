@@ -1,13 +1,17 @@
+## HTML
+* `GET/` `StaticPagesController#root`
 ## Front End Routes
-* `/login`
-* `/signup`
-* `/dashboard` - renders user dashboard that contains task index
-* `/task/new`
-* `/main`
-* `/task/price`
-* `/task/confirm`
+
+* `/login` - login user
+* `/signup` - sign up user
+* `:userId/dashboard` - user homepage
+* `/task/new` - start new task 
+* `/main` - splash page
+* `/task/price` - pick tasker
+* `/task/confirm` - task confirmation page
 ***
 ## Back End Routes
+
 ### users
 * `'GET' /api/users` - users index
 * `'GET' /api/users/:id` - user info
