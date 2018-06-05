@@ -6,7 +6,7 @@
 * `/signup` - sign up user
 * `:userId/dashboard` - user homepage
 * `/task/new` - start new task 
-* `/main` - splash page
+* `/` - splash page
 * `/task/price` - pick tasker
 * `/task/confirm` - task confirmation page
 ***
