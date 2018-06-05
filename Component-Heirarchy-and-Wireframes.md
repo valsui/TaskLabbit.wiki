@@ -19,8 +19,8 @@
 [![Sign_Up.png](https://s15.postimg.cc/c363akcsb/Sign_Up.png)](https://postimg.cc/image/4affil6t3/)
 ***
 ### NavBar : `/`
-    * `SessionButtonsContainer` + `SessionButtons` (login/logout buttons)   
-        * `State: session`
+* `SessionButtonsContainer` + `SessionButtons` (login/logout buttons)   
+    * `State: session`
 ### MainPage : `/`
 * `Main Header Splash`
     * `Main Header Tasks`
@@ -33,22 +33,31 @@
 ***
 ### Task Details : `/task/new`
 * `TaskDetailsFormContainer` + `TaskDeatilsFormComponent`
+   * State: `tasks`, `users`
 
 [![Details.png](https://s15.postimg.cc/7jtup9sej/Details.png)](https://postimg.cc/image/vnkmdkavb/)***
 ### Task Price : `/task/price`
-    * `TaskerIndexContainer` + `TaskerIndexComponent` 
-        * `TaskerItem`
-    * `TaskDateFormContainer` + `TaskDateFormComponent`
+* `TaskerIndexContainer` + `TaskerIndexComponent` 
+   * `TaskerIndexItem`
+      * State: `users`
+      * Props: `users for task type` - array of users that perform task type
+* `TaskDateFormContainer` + `TaskDateFormComponent`
 
 [![PIck_Tasker.png](https://s15.postimg.cc/vz22q0m2z/PIck_Tasker.png)](https://postimg.cc/image/uwrw7h39j/)
 ``
 ### Task Confirm : `/task/confirm`
-   * `ConfirmationFormContainer` + `ConfirmationFormComponent`
+* `ConfirmationFormContainer` + `ConfirmationFormComponent`
+   * state: `task`, `users`
 [![Confirm.png](https://s15.postimg.cc/wbtgw99ij/Confirm.png)](https://postimg.cc/image/plczmtmcn/)
 ***
 
 ### Dashboard : `/:userId/dashboard`
 * `TaskIndexContainer` + `TaskIndexComponent`
-    *`TaskIndexItem`
+   *`TaskIndexItem`
+      * State: `users`, `tasks`
+   * Component: 
+      * `TaskIndexItem`
+      * State: `task[:id]`, `users[:id]`
 * `TaskSearchContainer` + `TaskSearchComponent`
+   * Props: `TaskTypes`
 [![Dashboard.png](https://s15.postimg.cc/kmph8dy0b/Dashboard.png)](https://postimg.cc/image/z5wm9sr53/)
