@@ -8,7 +8,7 @@
 |  `password_digest` | string  | null:false, index:true  |
 |  `session_token` | string  | null:false, index:true  |
 |  `is_tasker` | bool  | null:false  |
-|  `location` | city  |   |
+|  `zipcode` | int  |  null:false |
 |  `has_vehicle` | bool  |   |
 |  `task_type_ability` | string  |   |
 |  `num_completed_tasks` | int  |   |
