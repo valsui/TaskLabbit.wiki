@@ -35,14 +35,12 @@
             first_name: "Timmy",
             last_name: "Smith",
             email: "john.smith@gmail.com",
-            user_task_ids: [5, 6, 1, 2], //tasks ordered
             is_tasker: false,
             reviews: 0,
             completed_tasks: 0,
             rating: null,
             tasker_description: "",
-            price: null,
-            tasker_task_ids: [] //tasks performed or to perform
+            price: null
           },
           //potential tasker for upcoming task (represented in locak slice?)
           7: {
@@ -50,14 +48,12 @@
             first_name: "Harry",
             last_name: "Labbit",
             email: "harrylabbit@gmail.com",
-            task_ids: [3, 18], //tasks ordered
             is_tasker: true,
             reviews: 20,
             completed_tasks: 55,
             rating: "98%",
             user_description: "I will do anything.",
             price: 30,
-            tasker_task_ids: [18, 3, 19] //tasks performed or to perform
           }
       },
     ui: {
@@ -72,7 +68,6 @@
             first_name: "Timmy",
             last_name: "Smith",
             email: "john.smith@gmail.com",
-            user_task_ids: [5, 6, 1, 2], //tasks ordered
            }
     }
 }
