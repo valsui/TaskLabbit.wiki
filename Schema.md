@@ -9,8 +9,8 @@
 |  `session_token` | string  | null:false, index:true  |
 |  `is_tasker` | bool  | null:false  |
 |  `zipcode` | int  |  null:false |
-|  `has_vehicle` | bool  |   |
 |  `task_type_ability` | string  |   |
+|  `has_vehicle` | bool  |   |
 |  `num_completed_tasks` | int  |   |
 |  `num_reviews` | int  |   |
 |  `rating` | int  |   |
@@ -29,7 +29,7 @@
 |  `time` | time  | null:false  |
 |  `location` | string  | null:false  |
 |  `description` | string  | null:false  |
-|  `need_vehicle` | bool  | default:false  |
+|  `task_duration` | bool  | default:false  |
 |  `user_id` | int  | null:false, index: true  |
 |  `tasker_id` | int | null:false, index: true  |
 |  `completed` | bool  | default:false  |
