@@ -57,10 +57,10 @@
           }
       },
     ui: {
-        loading:true
+      type: 'Mounting'
     },
     errors:{
-
+        sessionErrors: []
     },
     session:{
         currentUser:{
